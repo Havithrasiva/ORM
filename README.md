@@ -1,6 +1,7 @@
 # Ex02 Django ORM Web Application
 ## Date: 1.12.2026
-
+## Name:Havithra s
+## ref no:26011976
 ## AIM
 To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
 
